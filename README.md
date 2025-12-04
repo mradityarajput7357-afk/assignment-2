@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Game Improvement Project
 
 ## Overview
@@ -33,3 +34,6 @@ This project is a simple C-based console game where the player dodges falling ob
     ```bash
     .\game.exe
     ```
+=======
+# assignment-2
+>>>>>>> 2da7fa197eaa099e98fe8a42056df5e4bcf67f0f
